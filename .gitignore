@@ -1,0 +1,11 @@
+﻿# Java
+target/
+*.iml
+.idea/
+*.log
+
+# Node / Angular
+node_modules/
+dist/
+.tmp/
+.angular/
